@@ -1,0 +1,7 @@
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\bin\Debug\ProjectTwo.exe.config
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\bin\Debug\ProjectTwo.exe
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\bin\Debug\ProjectTwo.pdb
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\obj\Debug\ProjectTwo.csproj.AssemblyReference.cache
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\obj\Debug\ProjectTwo.csproj.CoreCompileInputs.cache
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\obj\Debug\ProjectTwo.exe
+C:\Users\laura\source\repos\ProjectTwo\ProjectTwo\obj\Debug\ProjectTwo.pdb
